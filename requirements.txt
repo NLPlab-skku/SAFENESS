@@ -1,0 +1,10 @@
+torch==2.8.0
+torchvision
+torchaudio
+transformers==4.56.0
+transformer-lens==2.16.1
+sae-lens==6.12.1
+numpy==1.26.4
+scikit-learn==1.7.1
+tqdm==4.67.1
+pandas
