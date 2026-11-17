@@ -8,7 +8,7 @@ The repository is organized into three main components: supplementary materials,
 
 ```text
 .
-├── SAFENESS_WSDM27_sup_20261111.pdf       # PDF file for supplementary explanations, results, and analyses
+├── SAFENESS_WSDM_2027_sup.pdf       # PDF file for supplementary explanations, results, and analyses
 ├── requirements.txt     # requirement file for experimental environment configurations
 └── src/                # Code for the proposed method and experiments
 ```
