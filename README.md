@@ -2,18 +2,21 @@
 
 This anonymous repository accompanies our paper and provides resources to support **reproducibility**, along with **additional experimental results and analyses** that complement the main manuscript.
 
-The repository is organized into three main components: Supplementary Materials, experimental environments, and source code.
+The repository is organized into three main components:
+1. Supplementary Materials (pdf file)
+2. Experimental Environments (txt file)
+3. Source Code
 
 ## Repository Structure
 
 ```text
 .
-├── **Supplementary_Materials_SAFENESS.pdf**       # Supplementary Materials PDF file
-├── requirements.txt     # requirement file for experimental environment configurations
+├── Supplementary_Materials_SAFENESS.pdf       # Supplementary Materials PDF file
+├── requirements.txt     # Requirement file for experimental environment configurations
 └── src/                # Code for the proposed method and experiments
 ```
 
-### 1. Supplementary Materials (`PDF files`)
+### 1. Supplementary Materials (`PDF file`)
 
 The supplementary materials contain the following sections:
 
