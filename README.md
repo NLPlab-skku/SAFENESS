@@ -3,9 +3,9 @@
 This anonymous repository accompanies our paper and provides resources to support **reproducibility**, along with **additional experimental results and analyses** that complement the main manuscript.
 
 The repository is organized into three main components:
-1. Supplementary Materials (pdf file)
-2. Experimental Environments (txt file)
-3. Source Code
+1. **Supplementary Materials** (pdf file)
+2. **Experimental Environment** (txt file)
+3. **Source Code**
 
 ## Repository Structure
 
