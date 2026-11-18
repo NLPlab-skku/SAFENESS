@@ -2,13 +2,13 @@
 
 This anonymous repository accompanies our paper and provides resources to support **reproducibility**, along with **additional experimental results and analyses** that complement the main manuscript.
 
-The repository is organized into three main components: supplementary materials, experimental environments, and source code.
+The repository is organized into three main components: Supplementary Materials, experimental environments, and source code.
 
 ## Repository Structure
 
 ```text
 .
-├── SAFENESS_WSDM_2027_sup.pdf       # PDF file for supplementary explanations, results, and analyses
+├── **Supplementary_Materials_SAFENESS.pdf**       # Supplementary Materials PDF file
 ├── requirements.txt     # requirement file for experimental environment configurations
 └── src/                # Code for the proposed method and experiments
 ```
