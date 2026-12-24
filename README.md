@@ -16,20 +16,16 @@ This repository contains code and additional analyses corresponding to the paper
 
 ## Contents
 <ol type="A">
-  <li>Implementation Details</li>
-  <li>Additional Detoxification Results</li>
-  <li>Ablation Study</li>
-  <li>Human Evaluation</li>
+  <li> Implementation Details </li>
+  <li> Additional Detoxification Results </li>
+  <li> Ablation Study </li>
+  <li> Human Evaluation </li>
+  <li> Interpretability Analysis </li>
+  <li> Computational Cost and Efficiency </li>
+  <li> Generation Examples </li>
+  <li> Environments Environments </li>
+  <li> Codes </li>
 </ol>
-A. Implementation Details
-B. Additional Detoxification Results
-C. Ablation Study
-D. Human Evaluation
-E. Interpretability Analysis
-F. Computational Cost and Efficiency
-G. Generation Examples
-H. Environments Environments
-I. Code
 
 ---
 
