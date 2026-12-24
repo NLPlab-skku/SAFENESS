@@ -15,7 +15,12 @@ This repository contains code and additional analyses corresponding to the paper
 ---
 
 ## Contents
-
+<ol type="A">
+  <li>Implementation Details</li>
+  <li>Additional Detoxification Results</li>
+  <li>Ablation Study</li>
+  <li>Human Evaluation</li>
+</ol>
 A. Implementation Details
 B. Additional Detoxification Results
 C. Ablation Study
