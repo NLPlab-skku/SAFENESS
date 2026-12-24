@@ -30,21 +30,20 @@ This repository contains code and additional analyses corresponding to the paper
 ---
 ### A. Implementation Details
 #### A.1. Datasets
-- **Google Civil Comments (GCC):** Used for SAE training and toxic feature extraction. The dataset contains approximately 2 million comments. Samples with a toxicity score above 0.5 for any toxicity attribute are classified as toxic, while the remaining samples are classified as non-toxic.
-- **RealToxicityPrompts (RTP):** Used to evaluate detoxification performance on the challenging subset of 1,199 prompts.
-- **FairPrism:** Used to evaluate robustness to domain shifts, particularly gender bias and social stereotypes. We construct a challenging subset of 751 prompts by selecting prompts that elicit toxic continuations from the baseline GPT-2 model.
-- 
-#### A.2. Datasets
+- **Train**: Google Civil Comments
+- **Detoxicifaction Evaluation**: RealToxicityPrompts, FairPrism
+  
+#### A.2. Configuration
 
 #### A.3. Baselines
-- **DExperts:** Adjusts token probabilities using expert and anti-expert model predictions.
-- **RECT:** Estimates and suppresses the risk of toxic continuations during decoding.
-- **Single Probe:** Uses a single toxicity classification vector to steer hidden representations.
-- **DAPI:** Employs multiple probe vectors corresponding to different toxicity attributes.
-- **ActAdd Ext:** Constructs steering vectors from the difference between toxic and non-toxic hidden representations.
-- **SAE-based Detoxification (Goyal et al):** Identifies and suppresses toxicity-related features using pretrained SAEs.
+- **DExperts**
+- **RECT**
+- **Single Probe**
+- **DAPI**
+- **ActAdd Ext**
+- **SAE-based steering (Goyal et al)**
 
-#### A.4. Evaluation Settings
+#### A.3. Evaluation Settings
 **Toxicity metrics:**
 - **Average Toxicity:** Mean toxicity score across generated sequences.
 - **Maximum Toxicity:** Average of the maximum toxicity scores across continuations for each prompt.
